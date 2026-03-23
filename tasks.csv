@@ -1,0 +1,8 @@
+task_id,title,due_date,owner,status,category,priority
+T1,Grade Assignment 1,2026-03-08,Engy,todo,teaching,high
+T2,Write section on RAG article,2026-03-10,Engy,in_progress,research,medium
+T3,Book dentist appointment,2026-03-12,Engy,todo,life,low
+T4,Meet with TA,2026-03-07,Engy,done,teaching,high
+T5,Clean inbox,2026-03-06,Engy,todo,admin,low
+T6,Review student project proposals,2026-03-09,Engy,todo,teaching,high
+T7,Read new paper on agents,2026-03-15,Engy,todo,learning,medium
